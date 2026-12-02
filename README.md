@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0769-max-chunks-to-make-sorted](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/0769-max-chunks-to-make-sorted) |
 | [1051-height-checker](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0769-max-chunks-to-make-sorted](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/0769-max-chunks-to-make-sorted) |
 | [1051-height-checker](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0769-max-chunks-to-make-sorted](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/0769-max-chunks-to-make-sorted) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Recursion
@@ -74,4 +77,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Stack
+|  |
+| ------- |
+| [0769-max-chunks-to-make-sorted](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/0769-max-chunks-to-make-sorted) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0769-max-chunks-to-make-sorted](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/0769-max-chunks-to-make-sorted) |
 <!---LeetCode Topics End-->
