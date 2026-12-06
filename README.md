@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2460-apply-operations-to-an-array](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2460-apply-operations-to-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2733-neither-minimum-nor-maximum](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2733-neither-minimum-nor-maximum) |
+| [2974-minimum-number-game](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2974-minimum-number-game) |
 ## Sorting
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2733-neither-minimum-nor-maximum](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2733-neither-minimum-nor-maximum) |
+| [2974-minimum-number-game](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2974-minimum-number-game) |
 ## Counting Sort
 |  |
 | ------- |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1929-concatenation-of-array](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1929-concatenation-of-array) |
 | [2460-apply-operations-to-an-array](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2460-apply-operations-to-an-array) |
+| [2974-minimum-number-game](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/3360-stone-removal-game) |
 ## Two Pointers
 |  |
@@ -93,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/3884-first-matching-character-from-both-ends) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2974-minimum-number-game](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2974-minimum-number-game) |
 <!---LeetCode Topics End-->
