@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1929-concatenation-of-array](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1929-concatenation-of-array) |
+| [2295-replace-elements-in-an-array](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2295-replace-elements-in-an-array) |
 | [2460-apply-operations-to-an-array](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2460-apply-operations-to-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2733-neither-minimum-nor-maximum](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2733-neither-minimum-nor-maximum) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1929-concatenation-of-array) |
+| [2295-replace-elements-in-an-array](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2295-replace-elements-in-an-array) |
 | [2460-apply-operations-to-an-array](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2460-apply-operations-to-an-array) |
 | [2974-minimum-number-game](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/3360-stone-removal-game) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1331-rank-transform-of-an-array](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2295-replace-elements-in-an-array](https://github.com/harshchaudhary50/DSA-Practice-/tree/master/2295-replace-elements-in-an-array) |
 ## Stack
 |  |
 | ------- |
